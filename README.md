@@ -27,7 +27,7 @@ An **AI-native operating hub** for small, fragmented professional trades — sta
 
 ### 1. Investment & Strategy Memo
 
-📄 [`investment-memo.md`](investment-memo.md)
+📄 [`investment-memo.pdf`](investment-memo.pdf)
 
 A VC-style investment memo covering:
 - **Beachhead selection** — TaxHub vs. CraftHub vs. LogHub (TaxHub wins on every dimension)
@@ -65,7 +65,7 @@ A fully functional single-page web application with three modules:
 
 ### 3. Product One-Pager
 
-📄 [`one-pager.md`](one-pager.md)
+📄 [`one-pager.pdf`](one-pager.pdf)
 
 What to build first as the real product, and the first three moves in the first 30 days:
 - **Move 1 (Days 1–10):** Ship Knowledge Brain + get 10 beta firms
@@ -110,8 +110,8 @@ That's it. The MVP is a static site — pure HTML, CSS, and JavaScript with zero
 ```
 taxhub-operating-hub/
 ├── README.md                     # ← You are here
-├── investment-memo.md            # VC-style investment & strategy memo
-├── one-pager.md                  # Product one-pager & 30-day roadmap
+├── investment-memo.pdf            # VC-style investment & strategy memo
+├── one-pager.pdf                  # Product one-pager & 30-day roadmap
 │
 └── taxhub-mvp/                   # Live MVP (open index.html in browser)
     ├── index.html                # Main application (19 KB)
