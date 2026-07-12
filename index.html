@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaxHub — AI Knowledge Brain for German Tax Advisors</title>
+  <meta name="description" content="TaxHub: An AI-native operating hub for German Steuerberater. Grounded knowledge Q&A, smart client intake, and deadline management — powered by real German tax law.">
+  <meta name="keywords" content="TaxHub, Steuerberater, AI, German tax, EStG, UStG, knowledge brain, client intake">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="header">
+    <a href="#" class="logo" onclick="location.reload();return false;">
+      <div class="logo-icon">T</div>
+      <div class="logo-text">Tax<span>Hub</span></div>
+    </a>
+    
+    <nav class="nav-tabs" aria-label="Main navigation">
+      <button class="nav-tab active" data-tab="knowledge" id="nav-knowledge">
+        <span class="tab-icon">🧠</span> Knowledge Q&A
+      </button>
+      <button class="nav-tab" data-tab="intake" id="nav-intake">
+        <span class="tab-icon">📋</span> Client Intake
+      </button>
+      <button class="nav-tab" data-tab="dashboard" id="nav-dashboard">
+        <span class="tab-icon">📊</span> Dashboard
+      </button>
+    </nav>
+    
+    <div class="header-badge">MVP v1.0</div>
+  </header>
+
+  <!-- ═══ MOBILE NAV ═══ -->
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="nav-tab active" data-tab="knowledge">🧠 Knowledge</button>
+    <button class="nav-tab" data-tab="intake">📋 Intake</button>
+    <button class="nav-tab" data-tab="dashboard">📊 Dashboard</button>
+  </nav>
+
+  <!-- ═══ MAIN CONTENT ═══ -->
+  <main class="main-content">
+
+    <!-- ════════════════════════════════════════════
+         KNOWLEDGE Q&A TAB
+         ════════════════════════════════════════════ -->
+    <section class="tab-content active" id="tab-knowledge">
+      
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          Powered by 45+ verified German tax regulations
+        </div>
+        <h1>
+          Your firm's <span class="gradient-text">AI Tax Brain</span>
+        </h1>
+        <p>
+          Ask any question about German tax law. Every answer is grounded in real regulations 
+          with source citations — EStG, UStG, KStG, AO, and more.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-value">45+</div>
+            <div class="stat-label">Regulations Indexed</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">6</div>
+            <div class="stat-label">Tax Law Areas</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">100%</div>
+            <div class="stat-label">Source-Cited</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q&A Chat -->
+      <div class="qa-container">
+        <!-- Suggested Questions -->
+        <div class="suggested-questions" id="suggestions"></div>
+        
+        <!-- Chat Messages -->
+        <div class="chat-area" id="chat-area"></div>
+        
+        <!-- Chat Input -->
+        <div class="chat-input-wrapper">
+          <div class="chat-input-container">
+            <input 
+              type="text" 
+              class="chat-input" 
+              id="chat-input" 
+              placeholder="Ask about German tax law — e.g., 'What is the Homeoffice-Pauschale?'" 
+              autocomplete="off"
+              aria-label="Type your tax question"
+            >
+            <button class="send-btn" id="send-btn" aria-label="Send question">
+              Search 🔍
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         CLIENT INTAKE TAB
+         ════════════════════════════════════════════ -->
+    <section class="tab-content" id="tab-intake">
+      <div class="intake-container">
+        <div class="intake-header">
+          <h2>Smart Client Intake</h2>
+          <p>Capture new client information and auto-generate a structured intake summary with welcome email draft</p>
+        </div>
+
+        <!-- Progress Steps -->
+        <div class="progress-steps">
+          <div class="progress-step active">
+            <div class="step-circle">1</div>
+            <div class="step-label">Personal Info</div>
+          </div>
+          <div class="progress-step">
+            <div class="step-circle">2</div>
+            <div class="step-label">Tax Details</div>
+          </div>
+          <div class="progress-step">
+            <div class="step-circle">3</div>
+            <div class="step-label">Documents</div>
+          </div>
+          <div class="progress-step">
+            <div class="step-circle">4</div>
+            <div class="step-label">Review</div>
+          </div>
+        </div>
+
+        <!-- Step 1: Personal Information -->
+        <div class="form-step active glass-card" style="padding: 2rem;">
+          <h3 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 1.5rem; display:flex; align-items:center; gap:8px;">
+            👤 Client Information
+          </h3>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="firstName">First Name *</label>
+              <input type="text" class="form-input" id="firstName" name="firstName" placeholder="Max" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lastName">Last Name *</label>
+              <input type="text" class="form-input" id="lastName" name="lastName" placeholder="Mustermann" required>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="email">Email *</label>
+              <input type="email" class="form-input" id="email" name="email" placeholder="max@example.de">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone</label>
+              <input type="tel" class="form-input" id="phone" name="phone" placeholder="+49 170 1234567">
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="clientType">Client Type *</label>
+            <select class="form-select" id="clientType" name="clientType">
+              <option value="">Select client type...</option>
+              <option value="Privatperson">Privatperson (Individual)</option>
+              <option value="Freiberufler">Freiberufler (Freelancer)</option>
+              <option value="Einzelunternehmer">Einzelunternehmer (Sole Proprietor)</option>
+              <option value="GmbH">GmbH</option>
+              <option value="UG (haftungsbeschränkt)">UG (haftungsbeschränkt)</option>
+              <option value="GbR">GbR (Civil Law Partnership)</option>
+              <option value="OHG/KG">OHG / KG</option>
+              <option value="AG">AG (Stock Corporation)</option>
+              <option value="Verein">Verein (Association)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="address">Address</label>
+            <input type="text" class="form-input" id="address" name="address" placeholder="Musterstraße 1, 80331 München">
+          </div>
+
+          <div class="form-nav">
+            <div></div>
+            <button class="btn btn-primary" onclick="intakeNext()">
+              Next Step →
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Tax Details -->
+        <div class="form-step glass-card" style="padding: 2rem;">
+          <h3 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 1.5rem; display:flex; align-items:center; gap:8px;">
+            📋 Tax Details & Service Selection
+          </h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="steuerId">Steuer-Identifikationsnummer</label>
+              <input type="text" class="form-input" id="steuerId" name="steuerId" placeholder="12 345 678 901" maxlength="14">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="steuerNr">Steuernummer</label>
+              <input type="text" class="form-input" id="steuerNr" name="steuerNr" placeholder="123/456/78901">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="taxYear">Tax Year *</label>
+              <select class="form-select" id="taxYear" name="taxYear">
+                <option value="2025">2025 (Current Year)</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022 or earlier</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inquiryType">Inquiry Type *</label>
+              <select class="form-select" id="inquiryType" name="inquiryType">
+                <option value="">Select type...</option>
+                <option value="Einkommensteuer">Einkommensteuer (Income Tax Return)</option>
+                <option value="Buchführung">Buchführung (Bookkeeping)</option>
+                <option value="Jahresabschluss">Jahresabschluss (Annual Financial Statements)</option>
+                <option value="Umsatzsteuer">Umsatzsteuer (VAT Advisory)</option>
+                <option value="Unternehmensgründung">Unternehmensgründung (Business Setup)</option>
+                <option value="Lohnbuchhaltung">Lohnbuchhaltung (Payroll)</option>
+                <option value="Betriebsprüfung">Betriebsprüfung (Tax Audit Support)</option>
+                <option value="Erbschaftsteuer">Erbschaft-/Schenkungsteuer (Inheritance/Gift Tax)</option>
+                <option value="International">International Tax Advisory</option>
+                <option value="General">General Tax Consultation</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Services Required</label>
+            <div class="form-checkbox-group">
+              <button type="button" class="checkbox-chip" onclick="toggleService(this, 'Einkommensteuer')">Einkommensteuer</button>
+              <button type="button" class="checkbox-chip" onclick="toggleService(this, 'Buchführung')">Buchführung</button>
+              <button type="button" class="checkbox-chip" onclick="toggleService(this, 'Jahresabschluss')">Jahresabschluss</button>
+              <button type="button" class="checkbox-chip" onclick="toggleService(this, 'Umsatzsteuer')">Umsatzsteuer</button>
+              <button type="button" class="checkbox-chip" onclick="toggleService(this, 'Lohnbuchhaltung')">Lohnbuchhaltung</button>
+              <button type="button" class="checkbox-chip" onclick="toggleService(this, 'Beratung')">Beratung</button>
+              <button type="button" class="checkbox-chip" onclick="toggleService(this, 'Betriebsprüfung')">Betriebsprüfung</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="urgency">Urgency *</label>
+            <select class="form-select" id="urgency" name="urgency">
+              <option value="Normal">Normal (10-14 business days)</option>
+              <option value="Low">Low (3-4 weeks)</option>
+              <option value="High">High (5-7 business days)</option>
+              <option value="Urgent">Urgent (2-3 business days)</option>
+            </select>
+          </div>
+
+          <div class="form-nav">
+            <button class="btn btn-secondary" onclick="intakePrev()">
+              ← Back
+            </button>
+            <button class="btn btn-primary" onclick="intakeNext()">
+              Next Step →
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 3: Documents & Notes -->
+        <div class="form-step glass-card" style="padding: 2rem;">
+          <h3 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 1.5rem; display:flex; align-items:center; gap:8px;">
+            📎 Documents & Additional Information
+          </h3>
+
+          <div class="form-group">
+            <label class="form-label" for="previousAdvisor">Previous Steuerberater (if transferring)</label>
+            <input type="text" class="form-input" id="previousAdvisor" name="previousAdvisor" placeholder="Name of previous advisor (for Aktenübergabe)">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="datevNr">DATEV Mandantennummer (if known)</label>
+            <input type="text" class="form-input" id="datevNr" name="datevNr" placeholder="e.g., 12345">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="referralSource">How did you hear about us?</label>
+            <select class="form-select" id="referralSource" name="referralSource">
+              <option value="">Select...</option>
+              <option value="Recommendation">Personal Recommendation</option>
+              <option value="Website">Website / Google Search</option>
+              <option value="Social Media">Social Media</option>
+              <option value="Steuerberaterkammer">Steuerberaterkammer Directory</option>
+              <option value="DATEV SmartExperts">DATEV SmartExperts</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="notes">Additional Notes</label>
+            <textarea class="form-textarea" id="notes" name="notes" placeholder="Any additional information about the client's situation, special requirements, or notes for the Steuerberater..."></textarea>
+          </div>
+
+          <div class="form-nav">
+            <button class="btn btn-secondary" onclick="intakePrev()">
+              ← Back
+            </button>
+            <button class="btn btn-primary" onclick="intakeNext()">
+              Review →
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 4: Review & Submit -->
+        <div class="form-step glass-card" style="padding: 2rem;">
+          <h3 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 1.5rem; display:flex; align-items:center; gap:8px;">
+            ✅ Review & Submit
+          </h3>
+
+          <div id="intake-summary-content"></div>
+
+          <div class="draft-output">
+            <h3>✉️ Auto-Generated Welcome Email Draft</h3>
+            <div id="draft-email-content"></div>
+          </div>
+
+          <div class="form-nav" style="margin-top: 2rem;">
+            <button class="btn btn-secondary" onclick="intakePrev()">
+              ← Edit
+            </button>
+            <button class="btn btn-success" onclick="submitIntake()">
+              ✅ Submit Intake
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         DASHBOARD TAB
+         ════════════════════════════════════════════ -->
+    <section class="tab-content" id="tab-dashboard">
+      <div class="dashboard-container">
+        <div class="dashboard-header">
+          <h2>Practice Dashboard</h2>
+          <p>Overview of your TaxHub activity, upcoming deadlines, and recent events</p>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-card-icon purple">🧠</div>
+            <div class="stat-card-value" id="stat-queries">0</div>
+            <div class="stat-card-label">Knowledge Queries</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-icon teal">📋</div>
+            <div class="stat-card-value" id="stat-intakes">0</div>
+            <div class="stat-card-label">Client Intakes</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-icon green">📚</div>
+            <div class="stat-card-value">45+</div>
+            <div class="stat-card-label">Regulations Indexed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card-icon amber">⏰</div>
+            <div class="stat-card-value">5</div>
+            <div class="stat-card-label">Upcoming Deadlines</div>
+          </div>
+        </div>
+
+        <!-- Dashboard Grid -->
+        <div class="dashboard-grid">
+          <!-- Deadline Tracker -->
+          <div class="dashboard-panel">
+            <div class="panel-header">
+              <h3 class="panel-title">⏰ Upcoming Deadlines</h3>
+              <span class="panel-badge">Tax Calendar</span>
+            </div>
+            <div id="deadline-list"></div>
+          </div>
+
+          <!-- Recent Activity -->
+          <div class="dashboard-panel">
+            <div class="panel-header">
+              <h3 class="panel-title">📌 Recent Activity</h3>
+              <span class="panel-badge">Live Feed</span>
+            </div>
+            <div id="activity-feed"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <p>
+      TaxHub MVP v1.0 — Built as a proof of concept for the Vertical AI Hub case study.
+      Knowledge base contains real German tax regulations (EStG, UStG, KStG, AO, GewStG).
+      <br>
+      Not legal advice. Always consult a qualified Steuerberater.
+    </p>
+  </footer>
+
+  <!-- Scripts (order matters) -->
+  <script src="knowledge-base.js"></script>
+  <script src="search-engine.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
