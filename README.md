@@ -2,11 +2,11 @@
 
 ## 🌐 Live Demo
 
-https://akshit5.github.io/taxhub-operating-hub/
+**[Launch TaxHub MVP](https://akshit5.github.io/taxhub-operating-hub/)**
 
 ## 💻 GitHub Repository
 
-https://github.com/akshit5/taxhub-operating-hub
+**[View Source Code](https://github.com/akshit5/taxhub-operating-hub)**
 
 > **Vertical AI Hub Case Study** — Investment memo, live MVP, and go-to-market one-pager for an AI knowledge brain and intake assistant purpose-built for German Steuerberater.
 
