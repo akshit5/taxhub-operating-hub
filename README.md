@@ -79,8 +79,8 @@ What to build first as the real product, and the first three moves in the first 
 
 ```bash
 # Clone the repo
-git clone <repo-url>
-cd shweta
+git clone https://github.com/akshit5/taxhub-operating-hub.git
+cd taxhub-operating-hub
 
 # Open the MVP — no install needed
 open taxhub-mvp/index.html        # macOS
@@ -108,7 +108,7 @@ That's it. The MVP is a static site — pure HTML, CSS, and JavaScript with zero
 ## 📁 Project Structure
 
 ```
-shweta/
+taxhub-operating-hub/
 ├── README.md                     # ← You are here
 ├── investment-memo.md            # VC-style investment & strategy memo
 ├── one-pager.md                  # Product one-pager & 30-day roadmap
