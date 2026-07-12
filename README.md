@@ -49,7 +49,7 @@ A VC-style investment memo covering:
 
 ### 2. Live MVP — TaxHub Knowledge Brain + Intake
 
-🌐 **Open [`taxhub-mvp/index.html`](taxhub-mvp/index.html) in any browser** — no server, no dependencies, no install.
+🌐 **🌐 Open index.html in any browser — no server, no dependencies, no installation required.
 
 A fully functional single-page web application with three modules:
 
@@ -91,9 +91,9 @@ git clone https://github.com/akshit5/taxhub-operating-hub.git
 cd taxhub-operating-hub
 
 # Open the MVP — no install needed
-open taxhub-mvp/index.html        # macOS
-start taxhub-mvp/index.html       # Windows
-xdg-open taxhub-mvp/index.html    # Linux
+open index.html        # macOS
+start index.html       # Windows
+xdg-open index.html    # Linux
 ```
 
 That's it. The MVP is a static site — pure HTML, CSS, and JavaScript with zero external dependencies.
@@ -115,18 +115,16 @@ That's it. The MVP is a static site — pure HTML, CSS, and JavaScript with zero
 
 ## 📁 Project Structure
 
-```
+```text
 taxhub-operating-hub/
 ├── README.md                     # ← You are here
-├── investment-memo.pdf            # VC-style investment & strategy memo
-├── one-pager.pdf                  # Product one-pager & 30-day roadmap
-│
-└── taxhub-mvp/                   # Live MVP (open index.html in browser)
-    ├── index.html                # Main application (19 KB)
-    ├── style.css                 # Premium dark theme + glassmorphism (29 KB)
-    ├── knowledge-base.js         # 45+ real German tax regulations (82 KB)
-    ├── search-engine.js          # BM25/TF-IDF search with German NLP (9 KB)
-    └── app.js                    # Application logic — chat, intake, dashboard (24 KB)
+├── investment-memo.pdf           # VC-style investment & strategy memo
+├── one-pager.pdf                 # Product one-pager & 30-day roadmap
+├── index.html                    # Main application
+├── style.css                     # UI styling
+├── knowledge-base.js             # 45+ German tax regulations
+├── search-engine.js              # BM25/TF-IDF search engine
+└── app.js                        # Application logic
 ```
 
 ---
