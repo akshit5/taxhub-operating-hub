@@ -1,4 +1,12 @@
-# 🧠 TaxHub — AI-Native Operating Hub for German Tax Advisors
+# 🧠 TaxHub — AI-Powered Operating Hub for German Tax Advisors
+
+## 🌐 Live Demo
+
+https://akshit5.github.io/taxhub-operating-hub/
+
+## 💻 GitHub Repository
+
+https://github.com/akshit5/taxhub-operating-hub
 
 > **Vertical AI Hub Case Study** — Investment memo, live MVP, and go-to-market one-pager for an AI knowledge brain and intake assistant purpose-built for German Steuerberater.
 
@@ -218,7 +226,7 @@ Month 10-12: + DATEV deep integration               → 1,500 firms, €300K MRR
 | Source | Relevance |
 |---|---|
 | [jupus.de](https://jupus.de) | Proof point — AI secretary for law firms (€13M Series A, 2,000+ firms) |
-| [DATEV](https://datev.de) | The incumbent — €1.51B revenue, 40K+ member firms, zero AI layer |
+| [DATEV](https://datev.de) | Market leader in tax software with €1.65B revenue (2025), ~927,900 customers, and over 40,000 cooperative members.  |
 | [godemi.com](https://godemi.com) | Inspiration — grounded knowledge brain pattern |
 | Bundessteuerberaterkammer | Market data — 90K+ Steuerberater, professional obligations |
 | EStG, UStG, KStG, AO, GewStG | Real German tax law used in the knowledge base |
@@ -240,7 +248,7 @@ This is a **case study and proof of concept**. The knowledge base contains real 
 - **HTML5** + **Vanilla CSS** + **Vanilla JavaScript** — zero dependencies
 - **BM25 Search Algorithm** — custom implementation with German NLP
 - **Design:** Glassmorphism, CSS gradients, CSS animations, Google Fonts (Inter)
-- **AI Assistance:** Built with Claude Code (Anthropic) as part of the case study
+- **AI Assistance:** Developed using AI-assisted workflows with Claude Code (Anthropic) to rapidly prototype and validate the product concept
 
 ---
 
